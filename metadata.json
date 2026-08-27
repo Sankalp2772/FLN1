@@ -1,0 +1,6 @@
+{
+  "name": "FLN Maths by B.I.Janamatti Sir",
+  "description": "FLN Maths by B.I.Janamatti Sir, PMSHRI KPS Jodakurli. Foundational math learning portal featuring bilingual English/Kannada voice and text, student and teacher login with password authentication, live student activity roster dashboard, printable worksheet generator, 18 foundational missions, kids mini supermarket, gamified XP/stars reward system, and competency diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
